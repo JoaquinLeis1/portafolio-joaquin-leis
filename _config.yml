@@ -1,10 +1,15 @@
-title: "Geoinnova Formación"
-description: "Proyectos SIG realizados en el Máster de Código Abierto"
+title: "Joaquín Leis Lago | Portafolio SIG"
+description: "SIG de código abierto"
+
 theme: jekyll-theme-cayman
+
+url: "https://joaquinleis1.github.io"
+baseurl: "/portafolio-joaquin-leis"
+
 navigation:
   - title: "Inicio"
     url: "/"
   - title: "Proyectos"
     url: "/proyectos"
-  - title: "Sobre Mí"
-    url: "/about"
+  - title: "Sobre mí"
+    url: "/acerca-de"
