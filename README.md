@@ -14,14 +14,7 @@ Mi objetivo es combinar la experiencia adquirida en el sector forestal con las p
 
 
 ## 🗺️ Proyectos Destacados
-- **ESPACIOS NATURALES DE LANZAROTE**  
-  [Ver proyecto](proyectos/proyecto1.md)
 
-- **ANÁLISIS DE UBICACIÓN DE CENTRO DE GESTIÓN DE RESIDUOS**  
-  [Ver proyecto](proyectos/proyecto2.md)
-
-- **PORTAL DE DATOS ESPACIALES CON GEONODE**  
-  [Ver proyecto](proyectos/proyecto3.md)
   
 ## 📬 Contacto
 📧 Email: leisbond@gmail.com
