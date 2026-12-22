@@ -68,7 +68,7 @@ Me interesa especialmente comprender los problemas desde diferentes perspectivas
 
 Hay una reflexión que resume mi manera de entender esta profesión:
 
-**«El monte es una escuela a la que no vas a enseñar lo que sabes, sino a aprender de lo que haces».**
+**«El monte es una escuela a la que no vas a enseñar lo que sabes, sino a aprender lo que haces».**
 
 ## Contacto
 
