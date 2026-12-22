@@ -1,4 +1,4 @@
-# 🌍 Geoinnova Formación
+# Joaquín Leis
 
 Soy Técnico Superior en Gestión y Organización de los Recursos Naturales y Paisajísticos, con más de 30 años de experiencia en el sector forestal.
 
@@ -24,5 +24,7 @@ Mi objetivo es combinar la experiencia adquirida en el sector forestal con las p
   [Ver proyecto](proyectos/proyecto3.md)
   
 ## 📬 Contacto
-📧 Email: formacion@geoinnova.org
-🔗 LinkedIn: [Tu Perfil](https://www.linkedin.com/school/geoinnova-formacion/)
+📧 Email: leisbond@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/joaquín-leis-lago-990a421a5
+
+
